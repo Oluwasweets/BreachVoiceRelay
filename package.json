@@ -1,0 +1,16 @@
+{
+  "name": "breach-voice-relay",
+  "version": "1.0.0",
+  "description": "BREACH lobby voice relay: a small UDP forwarder for VoiceLink party and private-lobby voice, authenticated with PlayFab session tickets.",
+  "main": "src/index.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "dev": "node --env-file-if-exists=.env src/index.js --dev",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.9"
+  }
+}
